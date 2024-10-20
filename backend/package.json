@@ -4,8 +4,8 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js",
+    "start": "node init && node index.js",
+    "dev": "node init && nodemon index.js",
     "test": "jest --detectOpenHandles",
     "test:watch": "jest --watch"
   },
@@ -46,6 +46,11 @@
     "moduleNameMapper": {
       "^(\\.{1,2}/.*)\\.js$": "$1"
     },
-    "moduleFileExtensions": ["js", "mjs", "json", "node"]
+    "moduleFileExtensions": [
+      "js",
+      "mjs",
+      "json",
+      "node"
+    ]
   }
 }
